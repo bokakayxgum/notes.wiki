@@ -6,3 +6,5 @@
 5. Redundancy – Consistent 
 6. Importance – Permanent
 Database give us structure. 
+
+![](https://github.com/munchan88/notes/blob/master/1.PNG)
